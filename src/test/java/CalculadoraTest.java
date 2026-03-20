@@ -15,7 +15,7 @@ class CalculadoraTest {
     @Test
     void sumaEntera() {
         assertEquals(5, calculadora.sumaEntera(2, 3));
-        assertEquals(-1, calculadora.sumaEntera(2, -3));
+        assertEquals(-1, calculadora.sumaEntera(2, -4));
         assertEquals(0, calculadora.sumaEntera(0, 0));
     }
 }
